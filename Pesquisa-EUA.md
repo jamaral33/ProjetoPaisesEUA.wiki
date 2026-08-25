@@ -53,3 +53,39 @@ A Cientologia é um movimento religioso fundado em 1953 pelo escritor norte-amer
 
 As práticas religiosas dos povos nativos dos Estados Unidos são diversas e variam entre as diferentes tribos. Em geral, essas crenças valorizam a conexão entre o ser humano, a natureza e o mundo espiritual. Muitos povos realizam cerimônias, danças, cantos e rituais para agradecer, buscar proteção ou marcar momentos importantes da vida. Elementos naturais, como o Sol, a Lua, os rios, as montanhas e os animais, são considerados sagrados em muitas tradições. Apesar dos desafios enfrentados ao longo da história, muitas comunidades indígenas preservam e continuam praticando suas crenças e costumes até os dias atuais.
 
+
+***
+## Danças e música
+
+O cenário cultural dos Estados Unidos da América sempre foi muito diverso, e isto não é diferente de sua musicalidade. Sempre sendo usada como meio de protesto e expressão para inclusão de grupos como os afro americanos, protagonistas de muitos gêneros musicais como: Jazz; Rap; Hip Hop; Blues; Rock.
+E tendo todas estas diversidades sonoras, é natural que suas danças sejam tão diversas quanto elas. 
+
+### Hip Hop
+
+O Hip Hop surgiu na década de 1970, no bairro do Bronx, em Nova York, como um movimento cultural criado principalmente por jovens das comunidades afro-americanas e latinas. Além de ser um gênero musical marcado pelo rap, pelas batidas produzidas por DJs e pelo ritmo envolvente, o Hip Hop também engloba a dança: “breakdance”, o grafite e a cultura urbana. Atualmente, é um dos estilos musicais mais influentes do mundo, exercendo grande impacto na moda, na linguagem e na cultura popular.
+
+### Jazz
+
+O Jazz é um dos gêneros musicais mais importantes da história dos Estados Unidos. Surgiu no início do século XX, na cidade de Nova Orleans, resultado da mistura de tradições musicais africanas, europeias e do blues. Caracteriza-se pela improvisação, ritmos marcantes e grande liberdade de expressão dos músicos. Ao longo do tempo, o jazz influenciou diversos outros estilos musicais e tornou-se um símbolo da cultura norte-americana, sendo apreciado em todo o mundo.
+
+### Moshing
+
+O Moshing é um estilo de dança que surgiu nos shows de punk rock e heavy metal nos Estados Unidos durante a década de 1980. Nessa prática, os participantes formam uma roda ou área aberta, conhecida como “mosh pit”, onde correm, pulam e se empurram ao ritmo da música. Apesar da aparência agressiva, o moshing é baseado em regras informais de respeito, como ajudar quem cai e evitar machucar outras pessoas. Atualmente, essa forma de dança também é comum em apresentações de gêneros como hardcore, Metalcore e algumas vertentes do rock alternativo.
+
+### Country
+
+O Country é um gênero musical que surgiu no sul dos Estados Unidos no início do século XX, influenciado pelas tradições musicais de imigrantes europeus, especialmente irlandeses e escoceses, além do folk e do blues. Suas músicas costumam abordar temas como a vida no campo, a família, o trabalho, o amor e a natureza. Instrumentos como violão, banjo, violino e guitarra são muito utilizados. Atualmente, o country é um dos estilos musicais mais populares dos Estados Unidos e possui grande influência na cultura e na identidade do país.
+
+
+***
+## Culinária
+
+A culinária dos Estados Unidos é muito diversificada, resultado da influência de povos indígenas, imigrantes europeus, africanos, asiáticos e latino-americanos. Cada região do país possui pratos típicos e tradições próprias. Entre os alimentos mais conhecidos estão o peru, tradicionalmente servido no Dia de Ação de Graças em receitas como peru assado e sanduíches; o frango frito, um dos pratos mais populares da culinária sulista; e a torta de maçã, considerada um dos maiores símbolos da culinária americana.
+Entre as bebidas, destaca-se o Yaupon, um chá preparado com as folhas da planta Ilex vomitória, consumido originalmente por diversos povos indígenas da América do Norte e que voltou a ganhar popularidade nos últimos anos. A Coca-Cola, criada em Atlanta, Geórgia, em 1886, tornou-se uma das bebidas mais conhecidas do mundo e um ícone da cultura americana. Já o suco de laranja é amplamente consumido no país, especialmente no café da manhã, sendo a Flórida uma das principais regiões produtoras de laranjas dos Estados Unidos.
+
+
+***
+## Esportes
+
+Os esportes desempenham um papel muito importante na cultura dos Estados Unidos, reunindo milhões de torcedores e movimentando grandes campeonatos todos os anos. Entre as modalidades mais populares está o basquete, criado no país em 1891 e representado pela NBA, considerada a principal liga de basquete do mundo. Outro esporte tradicional é o beisebol, conhecido como o "passatempo nacional" americano e praticado desde o século XIX.
+ Já o futebol americano é o esporte mais popular do país, com destaque para a NFL e o “Super Bowl”, um dos maiores eventos esportivos e televisivos do mundo. Esses esportes exercem grande influência na cultura, no entretenimento e na economia dos Estados Unidos.
